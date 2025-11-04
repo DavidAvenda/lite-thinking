@@ -14,7 +14,6 @@ class JwtServiceTest {
 
     @BeforeEach
     void setUp() {
-        // Secret with at least 32 bytes
         String secret = "super-secret-key-that-is-long-enough-123";
         jwtService = new JwtService(secret, 60);
         user = new UserAccount("user@litethinking.com", "encoded", UserRole.VIEWER);

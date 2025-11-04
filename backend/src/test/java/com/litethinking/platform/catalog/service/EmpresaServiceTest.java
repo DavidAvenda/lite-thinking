@@ -22,7 +22,7 @@ import static org.mockito.Mockito.when;
 
 @ExtendWith(MockitoExtension.class)
 class EmpresaServiceTest {
-
+     
     @Mock
     private EmpresaRepository empresaRepository;
 
@@ -44,7 +44,7 @@ class EmpresaServiceTest {
         when(empresaMapper.toResponse(entity)).thenReturn(expected);
 
         EmpresaResponse response = empresaService.crear(request);
-
+ 
         assertThat(response).isEqualTo(expected);
     }
 

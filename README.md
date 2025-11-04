@@ -83,12 +83,7 @@ AWS_REGION=us-east-1
 VITE_API_URL=https://<tu-backend>.onrender.com/api
 ```
 
-Credenciales precargadas en el seed (`backend/src/main/java/.../DataInitializer.java`):
-
-| Rol   | Usuario                  | Password   |
-|-------|--------------------------|------------|
-| ADMIN | admin@litethinking.com   | Admin123*  |
-| VIEWER| viewer@litethinking.com  | Viewer123* |
+Los usuarios de demostracion se inicializan automaticamente desde `backend/src/main/java/com/litethinking/platform/common/config/DataInitializer.java`. Consulta ese archivo (o variables de entorno seguras en tu despliegue) para revisar o ajustar credenciales.
 
 ## Ejecucion local
 

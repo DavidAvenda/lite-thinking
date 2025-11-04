@@ -32,7 +32,6 @@ public class Empresa {
     private Set<Producto> productos = new LinkedHashSet<>();
 
     protected Empresa() {
-        // JPA
     }
 
     public Empresa(String nit, String nombre, String direccion, String telefono) {
